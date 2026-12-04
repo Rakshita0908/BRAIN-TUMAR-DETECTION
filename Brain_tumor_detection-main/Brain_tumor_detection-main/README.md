@@ -11,26 +11,9 @@ app_port: 7860
 
 # 🧠 Brain Tumor Detection — MRI Classification
 
-### Deep Learning–Powered Binary MRI Classifier Using Fine-Tuned ResNet-50
-
-[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.1-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org)
-[![Flask](https://img.shields.io/badge/Flask-3.0-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
-[![Docker](https://img.shields.io/badge/Docker-Enabled-2496ED?style=flat-square&logo=docker&logoColor=white)](https://docker.com)
-
 **A production-ready web application that detects brain tumors in MRI scans using a fine-tuned ResNet-50 model built with PyTorch. Achieves ~99% validation accuracy. Deployed live on Hugging Face Spaces.**
 
 </div>
-
----
-
-## 🌐 Live Demo
-
-> **Try it instantly — no setup required!**
->
-> 👉 **[https://huggingface.co/spaces/DumbMaddy/Brain-Tumor-Detection-MRI](https://huggingface.co/spaces/DumbMaddy/Brain-Tumor-Detection-MRI)**
-
-Hosted on **Hugging Face Spaces** via Docker. Includes 6 pre-loaded sample MRI scans from the BRATS 2019 dataset for instant testing.
 
 ---
 
