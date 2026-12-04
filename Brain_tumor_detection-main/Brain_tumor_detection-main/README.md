@@ -20,8 +20,6 @@ app_port: 7860
 
 **A production-ready web application that detects brain tumors in MRI scans using a fine-tuned ResNet-50 model built with PyTorch. Achieves ~99% validation accuracy. Deployed live on Hugging Face Spaces.**
 
-[🚀 Try the Live Demo](https://huggingface.co/spaces/DumbMaddy/Brain-Tumor-Detection-MRI) · [📖 Project Details](PROJECT_DETAILS.md) · [📓 Training Notebook](training/medical-image.ipynb)
-
 </div>
 
 ---
