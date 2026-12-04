@@ -13,7 +13,6 @@ app_port: 7860
 
 ### Deep Learning–Powered Binary MRI Classifier Using Fine-Tuned ResNet-50
 
-[![Live Demo](https://img.shields.io/badge/🤗%20Live%20Demo-Hugging%20Face%20Spaces-blue?style=for-the-badge)](https://huggingface.co/spaces/DumbMaddy/Brain-Tumor-Detection-MRI)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.1-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org)
 [![Flask](https://img.shields.io/badge/Flask-3.0-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
@@ -284,9 +283,9 @@ The notebook `training/medical-image.ipynb` produces:
 
 ## 📬 Contact
 
-- **Email:** kmadhav0726@gmail.com
-- **Phone:** 9693600978
-- **Hugging Face:** [DumbMaddy](https://huggingface.co/DumbMaddy)
+- **Email:** rakshithaitagi29@gmail.com
+- **Phone:** 7349110204
+
 
 ---
 
